@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: 2FA-Dauer für Wordfence 1.1.5\n"
+"Language: da_DK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "2FA-Dauer für Wordfence"
+msgstr "2FA-varighed til Wordfence"
+
+msgid "Einstellungen"
+msgstr "Indstillinger"
+
+msgid "Wordfence Login Security wurde nicht gefunden. Das Plugin „Wordfence Security“ muss aktiv sein."
+msgstr "Wordfence Login Security blev ikke fundet. Plugin'et “Wordfence Security” skal være aktivt."
+
+msgid "Aktuell in Wordfence gespeicherte Dauer: %d Tage."
+msgstr "Varighed i øjeblikket gemt i Wordfence: %d dage."
+
+msgid "Die Wordfence-Option „Gerät merken“ ist ausgeschaltet. Aktiviere sie unter Wordfence → Login Security → Einstellungen, sonst erscheint das Häkchen nicht."
+msgstr "Wordfence-indstillingen “Husk enhed” er slået fra. Aktivér den under Wordfence → Login Security → Indstillinger, ellers vises afkrydsningsfeltet ikke."
+
+msgid "Standard für alle Nutzer (Tage)"
+msgstr "Standard for alle brugere (dage)"
+
+msgid "Gilt für Nutzer ohne eigenen Wert. 30 Tage entsprechen dem Wordfence-Standard. Ein Cookie braucht immer ein Ablaufdatum, „dauerhaft“ ist daher nicht möglich. Je länger der Wert, desto länger gilt ein gestohlenes Cookie."
+msgstr "Gælder for brugere uden egen værdi. 30 dage er Wordfence-standarden. En cookie skal altid have en udløbsdato, så “permanent” er ikke muligt. Jo længere værdi, desto længere er en stjålet cookie gyldig."
+
+msgid "Einen eigenen Wert pro Nutzer stellst du im Benutzerprofil ein. Bereits gesetzte Cookies behalten ihre alte Laufzeit, ein neuer Wert gilt erst bei der nächsten Anmeldung mit gesetztem Häkchen. Der Wordfence-Text „30 Tage“ auf der Login-Seite bleibt unverändert."
+msgstr "En individuel værdi pr. bruger indstilles i brugerprofilen. Allerede satte cookies beholder deres gamle levetid; en ny værdi gælder først ved næste login med afkrydsning. Wordfence-teksten “30 dage” på login-siden forbliver uændret."
+
+msgid "Nutzer mit eigenem Wert"
+msgstr "Brugere med egen værdi"
+
+msgid "Keine Nutzer mit eigenem Wert."
+msgstr "Ingen brugere med egen værdi."
+
+msgid "Nutzer"
+msgstr "Bruger"
+
+msgid "Tage"
+msgstr "Dage"
+
+msgid "Profil bearbeiten"
+msgstr "Rediger profil"
+
+msgid "2FA-Dauer (Tage)"
+msgstr "2FA-varighed (dage)"
+
+msgid "Leer lassen = Standard (%d Tage)."
+msgstr "Lad feltet være tomt = standard (%d dage)."

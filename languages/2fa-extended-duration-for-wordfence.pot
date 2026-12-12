@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: 2FA-Dauer für Wordfence 1.1.5\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "2FA-Dauer für Wordfence"
+msgstr ""
+
+msgid "Einstellungen"
+msgstr ""
+
+msgid "Wordfence Login Security wurde nicht gefunden. Das Plugin „Wordfence Security“ muss aktiv sein."
+msgstr ""
+
+msgid "Aktuell in Wordfence gespeicherte Dauer: %d Tage."
+msgstr ""
+
+msgid "Die Wordfence-Option „Gerät merken“ ist ausgeschaltet. Aktiviere sie unter Wordfence → Login Security → Einstellungen, sonst erscheint das Häkchen nicht."
+msgstr ""
+
+msgid "Standard für alle Nutzer (Tage)"
+msgstr ""
+
+msgid "Gilt für Nutzer ohne eigenen Wert. 30 Tage entsprechen dem Wordfence-Standard. Ein Cookie braucht immer ein Ablaufdatum, „dauerhaft“ ist daher nicht möglich. Je länger der Wert, desto länger gilt ein gestohlenes Cookie."
+msgstr ""
+
+msgid "Einen eigenen Wert pro Nutzer stellst du im Benutzerprofil ein. Bereits gesetzte Cookies behalten ihre alte Laufzeit, ein neuer Wert gilt erst bei der nächsten Anmeldung mit gesetztem Häkchen. Der Wordfence-Text „30 Tage“ auf der Login-Seite bleibt unverändert."
+msgstr ""
+
+msgid "Nutzer mit eigenem Wert"
+msgstr ""
+
+msgid "Keine Nutzer mit eigenem Wert."
+msgstr ""
+
+msgid "Nutzer"
+msgstr ""
+
+msgid "Tage"
+msgstr ""
+
+msgid "Profil bearbeiten"
+msgstr ""
+
+msgid "2FA-Dauer (Tage)"
+msgstr ""
+
+msgid "Leer lassen = Standard (%d Tage)."
+msgstr ""
