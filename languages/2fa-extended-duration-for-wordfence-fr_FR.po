@@ -1,53 +1,57 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: 2FA-Dauer für Wordfence 1.1.5\n"
+"Project-Id-Version: 2fa-extended-duration-for-wordfence\n"
+"Last-Translator: Michele Chesi\n"
 "Language: fr_FR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgid "2FA-Dauer für Wordfence"
+msgid "2FA Extended Duration for Wordfence"
 msgstr "Durée 2FA pour Wordfence"
 
-msgid "Einstellungen"
-msgstr "Réglages"
-
-msgid "Wordfence Login Security wurde nicht gefunden. Das Plugin „Wordfence Security“ muss aktiv sein."
-msgstr "Wordfence Login Security est introuvable. L'extension « Wordfence Security » doit être activée."
-
-msgid "Aktuell in Wordfence gespeicherte Dauer: %d Tage."
-msgstr "Durée actuellement enregistrée dans Wordfence : %d jours."
-
-msgid "Die Wordfence-Option „Gerät merken“ ist ausgeschaltet. Aktiviere sie unter Wordfence → Login Security → Einstellungen, sonst erscheint das Häkchen nicht."
-msgstr "L'option Wordfence « Mémoriser l'appareil » est désactivée. Activez-la dans Wordfence → Login Security → Réglages, sinon la case n'apparaîtra pas."
-
-msgid "Standard für alle Nutzer (Tage)"
-msgstr "Valeur par défaut pour tous les utilisateurs (jours)"
-
-msgid "Gilt für Nutzer ohne eigenen Wert. 30 Tage entsprechen dem Wordfence-Standard. Ein Cookie braucht immer ein Ablaufdatum, „dauerhaft“ ist daher nicht möglich. Je länger der Wert, desto länger gilt ein gestohlenes Cookie."
-msgstr "S'applique aux utilisateurs sans valeur propre. 30 jours est la valeur par défaut de Wordfence. Un cookie a toujours une date d'expiration, « permanent » n'est donc pas possible. Plus la valeur est élevée, plus un cookie volé reste valide longtemps."
-
-msgid "Einen eigenen Wert pro Nutzer stellst du im Benutzerprofil ein. Bereits gesetzte Cookies behalten ihre alte Laufzeit, ein neuer Wert gilt erst bei der nächsten Anmeldung mit gesetztem Häkchen. Der Wordfence-Text „30 Tage“ auf der Login-Seite bleibt unverändert."
-msgstr "Une valeur individuelle par utilisateur se règle dans le profil utilisateur. Les cookies déjà posés conservent leur ancienne durée ; une nouvelle valeur ne s'applique qu'à la prochaine connexion avec la case cochée. Le texte Wordfence « 30 jours » sur la page de connexion reste inchangé."
-
-msgid "Nutzer mit eigenem Wert"
-msgstr "Utilisateurs avec valeur propre"
-
-msgid "Keine Nutzer mit eigenem Wert."
-msgstr "Aucun utilisateur avec valeur propre."
-
-msgid "Nutzer"
-msgstr "Utilisateur"
-
-msgid "Tage"
-msgstr "Jours"
-
-msgid "Profil bearbeiten"
-msgstr "Modifier le profil"
-
-msgid "2FA-Dauer (Tage)"
+msgid "2FA duration (days)"
 msgstr "Durée 2FA (jours)"
 
-msgid "Leer lassen = Standard (%d Tage)."
+msgid "Applies to users without their own value. 30 days is the Wordfence default. A cookie always needs an expiry date, so “permanent” is not possible. The longer the value, the longer a stolen cookie stays valid."
+msgstr "S'applique aux utilisateurs sans valeur propre. 30 jours est la valeur par défaut de Wordfence. Un cookie a toujours une date d'expiration, « permanent » n'est donc pas possible. Plus la valeur est élevée, plus un cookie volé reste valide longtemps."
+
+msgid "Days"
+msgstr "Jours"
+
+msgid "Default for all users (days)"
+msgstr "Valeur par défaut pour tous les utilisateurs (jours)"
+
+msgid "Duration currently stored in Wordfence: %d days."
+msgstr "Durée actuellement enregistrée dans Wordfence : %d jours."
+
+msgid "Edit profile"
+msgstr "Modifier le profil"
+
+msgid "Leave empty = default (%d days)."
 msgstr "Laisser vide = valeur par défaut (%d jours)."
+
+msgid "No users with their own value."
+msgstr "Aucun utilisateur avec valeur propre."
+
+msgid "Set an individual value per user in the user profile. Cookies already set keep their old lifetime; a new value only applies at the next login with the checkbox ticked. The Wordfence label “30 days” on the login page stays unchanged."
+msgstr "Une valeur individuelle par utilisateur se règle dans le profil utilisateur. Les cookies déjà posés conservent leur ancienne durée ; une nouvelle valeur ne s'applique qu'à la prochaine connexion avec la case cochée. Le texte Wordfence « 30 jours » sur la page de connexion reste inchangé."
+
+msgid "Sets how long Wordfence Login Security remembers a device after the 2FA check – globally and per user (Wordfence default: 30 days)."
+msgstr "Définit combien de temps Wordfence Login Security mémorise un appareil après la vérification 2FA – globalement et par utilisateur (par défaut dans Wordfence : 30 jours)."
+
+msgid "Settings"
+msgstr "Réglages"
+
+msgid "The Wordfence option “Remember device” is turned off. Enable it under Wordfence → Login Security → Settings, otherwise the checkbox will not appear."
+msgstr "L'option Wordfence « Mémoriser l'appareil » est désactivée. Activez-la dans Wordfence → Login Security → Réglages, sinon la case n'apparaîtra pas."
+
+msgid "User"
+msgstr "Utilisateur"
+
+msgid "Users with their own value"
+msgstr "Utilisateurs avec valeur propre"
+
+msgid "Wordfence Login Security was not found. The “Wordfence Security” plugin must be active."
+msgstr "Wordfence Login Security est introuvable. L'extension « Wordfence Security » doit être activée."

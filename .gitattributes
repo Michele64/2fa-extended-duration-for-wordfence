@@ -1,3 +1,12 @@
 *.mo binary
 *.sh text eol=lf
 *.php text eol=lf
+
+# Kept in the repository, but not part of the release ZIP (and thus not on customer sites).
+release.sh                                    export-ignore
+README.md                                     export-ignore
+2fa-extended-duration-for-wordfence.md        export-ignore
+.gitattributes                                export-ignore
+.gitignore                                    export-ignore
+languages/*.po                                export-ignore
+languages/*.pot                               export-ignore
