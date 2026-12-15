@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: 2fa-extended-duration-for-wordfence\n"
+"Last-Translator: Michele Chesi\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "2FA Extended Duration for Wordfence"
+msgstr "2FA Extended Duration for Wordfence"
+
+msgid "2FA duration (days)"
+msgstr "2FA-duur (dagen)"
+
+msgid "Applies to users without their own value. 30 days is the Wordfence default. A cookie always needs an expiry date, so “permanent” is not possible. The longer the value, the longer a stolen cookie stays valid."
+msgstr "Geldt voor gebruikers zonder eigen waarde. 30 dagen is de standaard van Wordfence. Een cookie heeft altijd een vervaldatum nodig, dus “permanent” is niet mogelijk. Hoe hoger de waarde, hoe langer een gestolen cookie geldig blijft."
+
+msgid "Days"
+msgstr "Dagen"
+
+msgid "Default for all users (days)"
+msgstr "Standaard voor alle gebruikers (dagen)"
+
+msgid "Duration currently stored in Wordfence: %d days."
+msgstr "Momenteel in Wordfence opgeslagen duur: %d dagen."
+
+msgid "Edit profile"
+msgstr "Profiel bewerken"
+
+msgid "Leave empty = default (%d days)."
+msgstr "Leeg = standaard (%d dagen)."
+
+msgid "No users with their own value."
+msgstr "Geen gebruikers met een eigen waarde."
+
+msgid "Set an individual value per user in the user profile. Cookies already set keep their old lifetime; a new value only applies at the next login with the checkbox ticked. The Wordfence label “30 days” on the login page stays unchanged."
+msgstr "Stel per gebruiker een eigen waarde in via het gebruikersprofiel. Reeds geplaatste cookies behouden hun oude levensduur; een nieuwe waarde geldt pas bij de volgende login met het selectievakje aangevinkt. Het Wordfence-label “30 dagen” op de inlogpagina blijft ongewijzigd."
+
+msgid "Sets how long Wordfence Login Security remembers a device after the 2FA check – globally and per user (Wordfence default: 30 days)."
+msgstr "Bepaalt hoe lang Wordfence Login Security een apparaat onthoudt na de 2FA-controle – globaal en per gebruiker (standaard van Wordfence: 30 dagen)."
+
+msgid "Settings"
+msgstr "Instellingen"
+
+msgid "The Wordfence option “Remember device” is turned off. Enable it under Wordfence → Login Security → Settings, otherwise the checkbox will not appear."
+msgstr "De Wordfence-optie “Apparaat onthouden” staat uit. Schakel hem in via Wordfence → Login Security → Instellingen, anders verschijnt het selectievakje niet."
+
+msgid "User"
+msgstr "Gebruiker"
+
+msgid "Users with their own value"
+msgstr "Gebruikers met een eigen waarde"
+
+msgid "Wordfence Login Security was not found. The “Wordfence Security” plugin must be active."
+msgstr "Wordfence Login Security is niet gevonden. De plugin “Wordfence Security” moet actief zijn."

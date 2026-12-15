@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: 2fa-extended-duration-for-wordfence\n"
+"Last-Translator: Michele Chesi\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "2FA Extended Duration for Wordfence"
+msgstr "2FA Extended Duration for Wordfence"
+
+msgid "2FA duration (days)"
+msgstr "2FA の有効期間(日)"
+
+msgid "Applies to users without their own value. 30 days is the Wordfence default. A cookie always needs an expiry date, so “permanent” is not possible. The longer the value, the longer a stolen cookie stays valid."
+msgstr "独自の値を持たないユーザーに適用されます。30 日は Wordfence の初期値です。Cookie には必ず有効期限が必要なため、「無期限」にはできません。値が長いほど、盗まれた Cookie が有効な期間も長くなります。"
+
+msgid "Days"
+msgstr "日"
+
+msgid "Default for all users (days)"
+msgstr "全ユーザーの初期値(日)"
+
+msgid "Duration currently stored in Wordfence: %d days."
+msgstr "Wordfence に現在保存されている期間: %d 日。"
+
+msgid "Edit profile"
+msgstr "プロフィールを編集"
+
+msgid "Leave empty = default (%d days)."
+msgstr "空欄 = 初期値(%d 日)。"
+
+msgid "No users with their own value."
+msgstr "独自の値を持つユーザーはいません。"
+
+msgid "Set an individual value per user in the user profile. Cookies already set keep their old lifetime; a new value only applies at the next login with the checkbox ticked. The Wordfence label “30 days” on the login page stays unchanged."
+msgstr "ユーザープロフィールで、ユーザーごとに個別の値を設定します。すでに設定された Cookie は元の有効期間のままで、新しい値は、チェックボックスをオンにした次回のログインから適用されます。ログインページの Wordfence のラベル「30 日」は変わりません。"
+
+msgid "Sets how long Wordfence Login Security remembers a device after the 2FA check – globally and per user (Wordfence default: 30 days)."
+msgstr "2FA の確認後に Wordfence Login Security がデバイスを記憶する期間を、全体およびユーザーごとに設定します(Wordfence の初期値: 30 日)。"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "The Wordfence option “Remember device” is turned off. Enable it under Wordfence → Login Security → Settings, otherwise the checkbox will not appear."
+msgstr "Wordfence のオプション「デバイスを記憶」がオフになっています。Wordfence → Login Security → 設定 で有効にしてください。そうしないとチェックボックスが表示されません。"
+
+msgid "User"
+msgstr "ユーザー"
+
+msgid "Users with their own value"
+msgstr "独自の値を持つユーザー"
+
+msgid "Wordfence Login Security was not found. The “Wordfence Security” plugin must be active."
+msgstr "Wordfence Login Security が見つかりません。「Wordfence Security」プラグインを有効にする必要があります。"

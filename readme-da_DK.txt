@@ -4,7 +4,7 @@ Tags: wordfence, 2fa, to-faktor, login, sikkerhed
 Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -30,6 +30,9 @@ Dette er et uafhængigt tilføjelsesplugin og ikke tilknyttet Defiant Inc. eller
 4. Valgfrit: udfyld feltet „2FA-varighed (dage)“ i en brugerprofil.
 
 == Changelog ==
+
+= 1.2.1 =
+* Tilføjet oversættelser: spansk, portugisisk (Brasilien), hollandsk, polsk, japansk og kinesisk (forenklet).
 
 = 1.2.0 =
 * Automatiske opdateringer via GitHub-udgivelser (Plugin Update Checker 6.x) med lokaliseret „Se detaljer“-popup; engelsk er nu kildesproget (tysk, dansk, italiensk og fransk som oversættelser); visningsnavn ændret til „2FA Extended Duration for Wordfence“; readme-filer og engelsk README tilføjet.

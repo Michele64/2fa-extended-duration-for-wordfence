@@ -3,7 +3,7 @@
  * Plugin Name:       2FA Extended Duration for Wordfence
  * Description:       Sets how long Wordfence Login Security remembers a device after the 2FA check – globally and per user (Wordfence default: 30 days).
  * Plugin URI:        https://github.com/Michele64/2fa-extended-duration-for-wordfence
- * Version:           1.2.0
+ * Version:           1.2.1
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            Michele Chesi
@@ -16,7 +16,7 @@ if (!defined('ABSPATH')) {
 	exit;
 }
 
-define('WF2FAGM_VERSION', '1.2.0');
+define('WF2FAGM_VERSION', '1.2.1');
 define('WF2FAGM_OPTION_DEFAULT', 'wf2fagm_default_days'); // Default for all users without their own value
 define('WF2FAGM_OPTION_VERSION', 'wf2fagm_version');
 define('WF2FAGM_USER_META', 'wf2fagm_days');              // Own value per user

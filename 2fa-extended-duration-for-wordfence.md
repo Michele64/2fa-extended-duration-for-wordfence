@@ -1,6 +1,6 @@
 # 2FA-Dauer für Wordfence (2fa-extended-duration-for-wordfence)
 
-**Version:** 1.2.0
+**Version:** 1.2.1
 
 ## Lizenz und Marke
 GPL-2.0-or-later (`LICENSE`). Unabhängiges Plugin, nicht mit Wordfence/Defiant verbunden; Name bewusst „… für Wordfence“. Kein Wordfence-Code kopiert, nur Aufrufe öffentlicher Klassen/Hooks.
@@ -25,7 +25,7 @@ Steuert die Laufzeit des „Gerät merken“-Cookies von Wordfence Login Securit
 Version von Hand überall eintragen: Plugin-Header, `WF2FAGM_VERSION`, `**Version:**` in `README.md` und dieser Datei, `Stable tag` und `= x.y.z =` in `readme.txt` und allen `readme-{locale}.txt`. `release.sh` liest die Version, prüft sie, committet, taggt `vX.Y.Z`, pusht und erstellt das GitHub-Release mit ZIP-Asset (`git archive`, Ordner im ZIP ohne Version; `export-ignore` in `.gitattributes`). Das Skript ändert selbst keine Dateien (setzt `gh auth login` voraus).
 
 ## Updates und Sprachen
-- Quelltexte sind Englisch; Übersetzungen `de_DE`, `da_DK`, `it_IT`, `fr_FR`. Anzeigename englisch „2FA Extended Duration for Wordfence“, auf Deutsch „2FA-Dauer für Wordfence“.
+- Quelltexte sind Englisch; Übersetzungen `de_DE`, `da_DK`, `it_IT`, `fr_FR`, `es_ES`, `pt_BR`, `nl_NL`, `pl_PL`, `ja`, `zh_CN`. Anzeigename englisch „2FA Extended Duration for Wordfence“, auf Deutsch „2FA-Dauer für Wordfence“.
 - Plugin Update Checker 6.x in `lib/plugin-update-checker/`, Start bei `init` (Priorität 20) nur im Backend, bei Cron und in WP-CLI; optionale Konstante `WF2FAGM_GITHUB_TOKEN`.
 - Das Popup „Details ansehen“ zeigt die lokalisierte `readme-{locale}.txt` (Filter `wf2fagm_localize_plugin_info`, Sprach-Fallback z. B. `de_AT` → `de_DE`).
 
@@ -35,7 +35,7 @@ Version von Hand überall eintragen: Plugin-Header, `WF2FAGM_VERSION`, `**Versio
 - `readme.txt`, `readme-{locale}.txt` – Quelle für das „Details ansehen“-Popup
 - `lib/plugin-update-checker/` – Updates über GitHub-Releases
 - `uninstall.php` – entfernt Optionen und Nutzerwerte
-- `languages/` – .pot, .po, .mo (de_DE, da_DK, it_IT, fr_FR)
+- `languages/` – .pot, .po, .mo (de_DE, da_DK, it_IT, fr_FR, es_ES, pt_BR, nl_NL, pl_PL, ja, zh_CN)
 
 ## Bekannte Grenzen
 - Cookie braucht ein Ablaufdatum, Maximum im Plugin 3650 Tage.
@@ -45,6 +45,7 @@ Version von Hand überall eintragen: Plugin-Header, `WF2FAGM_VERSION`, `**Versio
 
 
 ## Versionsverlauf (Kurzfassung)
+- 1.2.1: Neu: Übersetzungen für Spanisch, Portugiesisch (Brasilien), Niederländisch, Polnisch, Japanisch und Chinesisch samt lokalisierten readme-Dateien.
 - 1.2.0: Automatische Updates über GitHub (Update-Checker 6.x) mit lokalisiertem Popup, Quellsprache Englisch (de/da/it/fr als Übersetzungen), englischer Anzeigename, readme-Dateien und englische README.
 - 1.1.5: Englischer Slug `2fa-extended-duration-for-wordfence`.
 - 1.1.4: GitHub-Vorbereitung.

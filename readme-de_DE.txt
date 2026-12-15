@@ -4,7 +4,7 @@ Tags: wordfence, 2fa, zwei-faktor, anmeldung, sicherheit
 Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -30,6 +30,9 @@ Dieses Plugin ist ein unabhängiges Zusatzplugin und steht in keiner Verbindung 
 4. Optional: Im Benutzerprofil das Feld „2FA-Dauer (Tage)“ ausfüllen.
 
 == Changelog ==
+
+= 1.2.1 =
+* Übersetzungen ergänzt: Spanisch, Portugiesisch (Brasilien), Niederländisch, Polnisch, Japanisch und Chinesisch (vereinfacht).
 
 = 1.2.0 =
 * Automatische Updates über GitHub-Releases (Plugin Update Checker 6.x) mit lokalisiertem „Details ansehen“-Popup; Englisch ist jetzt die Quellsprache (Deutsch, Dänisch, Italienisch und Französisch als Übersetzungen); Anzeigename in „2FA Extended Duration for Wordfence“ geändert (auf Deutsch weiterhin „2FA-Dauer für Wordfence“); readme-Dateien und englische README ergänzt.

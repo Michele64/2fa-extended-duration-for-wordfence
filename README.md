@@ -1,6 +1,6 @@
 # 2FA Extended Duration for Wordfence
 
-**Version:** 1.2.0
+**Version:** 1.2.1
 
 Sets how long **Wordfence Login Security** remembers a device after a successful 2FA check (the “Remember for 30 days” checkbox). Wordfence offers no interface for the duration, but it is stored as the setting `remember-device-duration`. This plugin sets it – globally and per user.
 
@@ -40,7 +40,7 @@ The global value from 1.0.0 (365 days) is discarded. The new default is 30 days.
 
 ## Languages
 
-English (source), German, Danish, Italian, French.
+English (source), German, Danish, Italian, French, Spanish, Portuguese (Brazil), Dutch, Polish, Japanese, Chinese (Simplified).
 
 ## Versioning
 

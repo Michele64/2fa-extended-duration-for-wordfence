@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: 2fa-extended-duration-for-wordfence\n"
+"Last-Translator: Michele Chesi\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "2FA Extended Duration for Wordfence"
+msgstr "2FA Extended Duration for Wordfence"
+
+msgid "2FA duration (days)"
+msgstr "2FA 有效期(天)"
+
+msgid "Applies to users without their own value. 30 days is the Wordfence default. A cookie always needs an expiry date, so “permanent” is not possible. The longer the value, the longer a stolen cookie stays valid."
+msgstr "适用于没有自定义值的用户。30 天是 Wordfence 的默认值。Cookie 必须有过期时间,因此无法设置为“永久”。数值越大,被盗的 Cookie 保持有效的时间越长。"
+
+msgid "Days"
+msgstr "天"
+
+msgid "Default for all users (days)"
+msgstr "所有用户的默认值(天)"
+
+msgid "Duration currently stored in Wordfence: %d days."
+msgstr "Wordfence 中当前存储的有效期:%d 天。"
+
+msgid "Edit profile"
+msgstr "编辑个人资料"
+
+msgid "Leave empty = default (%d days)."
+msgstr "留空 = 默认值(%d 天)。"
+
+msgid "No users with their own value."
+msgstr "没有设置自定义值的用户。"
+
+msgid "Set an individual value per user in the user profile. Cookies already set keep their old lifetime; a new value only applies at the next login with the checkbox ticked. The Wordfence label “30 days” on the login page stays unchanged."
+msgstr "在用户个人资料中为每个用户设置单独的值。已设置的 Cookie 保持原有的有效期;新值仅在下次勾选复选框登录时生效。登录页面上 Wordfence 的“30 天”标签保持不变。"
+
+msgid "Sets how long Wordfence Login Security remembers a device after the 2FA check – globally and per user (Wordfence default: 30 days)."
+msgstr "设置 Wordfence Login Security 在通过 2FA 验证后记住设备的时长,可全局设置,也可按用户设置(Wordfence 默认值:30 天)。"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "The Wordfence option “Remember device” is turned off. Enable it under Wordfence → Login Security → Settings, otherwise the checkbox will not appear."
+msgstr "Wordfence 选项“记住设备”已关闭。请在 Wordfence → Login Security → 设置 中启用,否则复选框不会显示。"
+
+msgid "User"
+msgstr "用户"
+
+msgid "Users with their own value"
+msgstr "有自定义值的用户"
+
+msgid "Wordfence Login Security was not found. The “Wordfence Security” plugin must be active."
+msgstr "未找到 Wordfence Login Security。必须启用“Wordfence Security”插件。"

@@ -4,7 +4,7 @@ Tags: wordfence, 2fa, due fattori, accesso, sicurezza
 Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -30,6 +30,9 @@ Questo è un componente aggiuntivo indipendente, non affiliato a Defiant Inc. o 
 4. Facoltativo: compila il campo «Durata 2FA (giorni)» in un profilo utente.
 
 == Changelog ==
+
+= 1.2.1 =
+* Aggiunte traduzioni: spagnolo, portoghese (Brasile), olandese, polacco, giapponese e cinese (semplificato).
 
 = 1.2.0 =
 * Aggiornamenti automatici tramite release GitHub (Plugin Update Checker 6.x) con popup «Visualizza dettagli» localizzato; l'inglese è ora la lingua di origine (tedesco, danese, italiano e francese come traduzioni); nome visualizzato cambiato in «2FA Extended Duration for Wordfence»; aggiunti file readme e README inglese.
