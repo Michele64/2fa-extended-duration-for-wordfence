@@ -1,5 +1,5 @@
 === 2FA Extended Duration for Wordfence ===
-Contributors: michelechesi
+Contributors: Michele64
 Tags: wordfence, 2fa, to-faktor, login, sikkerhed
 Requires at least: 5.8
 Tested up to: 7.2
